@@ -1,5 +1,9 @@
 # ZEC Units
 
+[Open the application](https://zec-units.apps.zkforge.fun) | [Development timeline](https://zkforge.fun/applications/zec-units)
+
+![Screenshot of ZEC Units](docs/screenshot.png)
+
 Convert between ZEC, millizec (mZEC) and zatoshis with exact integer arithmetic. For developers, wallet testers and anyone who reads fees or raw transaction data and would rather not move a decimal point eight places by hand.
 
 1 ZEC = 1,000 mZEC = 100,000,000 zatoshis.
